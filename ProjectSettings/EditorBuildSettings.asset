@@ -4,7 +4,19 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/LoginScene.unity
+    guid: 70633741275ff414cbf7669326181c4e
+  - enabled: 1
+    path: Assets/Scenes/RegisterScene.unity
+    guid: 445d757e378728246ab20da92a2cf33d
+  - enabled: 1
+    path: Assets/VideoIntro.unity
+    guid: 809241ca2ac6da349899b56e0a111e66
+  - enabled: 1
+    path: Assets/Scenes/New Scene.unity
+    guid: d72f913309638774cb5ed7e78677d6a1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3946c34643e4aae4b9719a99a780edae, type: 2}

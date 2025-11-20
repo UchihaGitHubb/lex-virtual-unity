@@ -3,12 +3,122 @@ guid: d51534f4f3c21444186b690d0b6eb1b4
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 20200227-155353-est
+    second: {fileID: 2100000, guid: 860984a40f51d7c4aa4059371368a16c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 20200414-145749-cest
+    second: {fileID: 2100000, guid: b49a14d46670efb43aff1537311ed92c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 20220423-9347-utc+2
+    second: {fileID: 2100000, guid: 6a18320afba8c6e4c99c0b9865db35f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 33_polished
+    second: {fileID: 2100000, guid: 084a983000b5eee42b03a2b310bc1ca7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 81949820-686B-40C4-B474-EEA92AC123E0
+    second: {fileID: 2100000, guid: 0bf363840317f7f41ba26912ae074dfb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: C589DFCB-DD7A-4971-A195-3FCC9DFDAAF3
+    second: {fileID: 2100000, guid: a22e234fbf236474f84013481d6bf46d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: banc_ww_001___metal_vis
+    second: {fileID: 2100000, guid: 378eebc8f95c1f2499a7f03465afbc3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: beige_006_Wall_Entity_Material
+    second: {fileID: 2100000, guid: 55e1038f69a2e5841984cf74b359bac2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bois_010
+    second: {fileID: 2100000, guid: fbd6648822734cd4c9da627b56069c62, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bois_084
+    second: {fileID: 2100000, guid: 51832a4d545ee6f4a890e89999380b19, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cuir_001
+    second: {fileID: 2100000, guid: bf1928ec1d93d9244a6a4a2d66aa8918, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: enduit_004_Room_Entity_Material
+    second: {fileID: 2100000, guid: 8957516a493da6148bd997ccc34af2c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: enduit_004_Wall_Entity_Material
+    second: {fileID: 2100000, guid: af7e855691f734541987d2b486eebeaf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fenetre_us_009_48_new___verre
+    second: {fileID: 2100000, guid: 43c8d081d3d11894db9a0128b280baae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gris_002
+    second: {fileID: 2100000, guid: 01c86cb50b8dd294d9f78efe3d2b53c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gris_004
+    second: {fileID: 2100000, guid: 2b56b65d65ec2294194c8ce5cbe86337, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pack_004_salon_002_tableau___enduit1
+    second: {fileID: 2100000, guid: 58fabbb9fb1f90f4b925c9f63ba2a30c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: parquet_043_Room_Entity_Material
+    second: {fileID: 2100000, guid: 12c422aa972ca274eb9246f092dafcd2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tex_marbre7_new_Wall_Entity_Material
+    second: {fileID: 2100000, guid: 847f2dbe9b47f294f8dce47ea8da2b87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tex_plan_travail3_new
+    second: {fileID: 2100000, guid: adfdf12b11cc0eb469022dda04c5568f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vinyle_006_new_Room_Entity_Material
+    second: {fileID: 2100000, guid: 76ecf837e3860cf439455cca149ab3cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vitre_transparente
+    second: {fileID: 2100000, guid: b31d640d3e660564aac0cf5d4a301601, type: 2}
   materials:
     materialImportMode: 2
     materialName: 1
     materialSearch: 1
-    materialLocation: 0
+    materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
