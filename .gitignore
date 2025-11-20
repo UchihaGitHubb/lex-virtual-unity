@@ -1,6 +1,4 @@
-# Archivos y carpetas que NO queremos subir a GitHub en proyectos Unity
-
-# Carpeta gigante de cache de Unity
+# === UNITY ===
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -8,15 +6,10 @@
 [Bb]uilds/
 [Ll]ogs/
 [Mm]emoryCaptures/
-sysinfo.txt
+UserSettings/
+Assets/StreamingAssets/aa.meta
 
-# Cache del Asset Store
-[Aa]sset[Ss]tore/
-
-# Carpeta de configuración local del usuario
-[Uu]ser[Ss]ettings/
-
-# Archivos de Visual Studio / Rider / IDEs
+# === VISUAL STUDIO / RIDER ===
 *.csproj
 *.unityproj
 *.sln
@@ -31,24 +24,17 @@ sysinfo.txt
 *.mdb
 *.opendb
 *.VC.db
-
-# Rider
 .idea/
 *.sln.iml
 
-# Archivos de logs temporales
-*.log
-*.meta~
+# === UNITY CACHE / ASSET STORE ===
+[Aa]sset[Ss]tore/
+sysinfo.txt
 
-# Builds exportadas
+# === BUILDS ===
 *.apk
 *.aab
 *.exe
+*.zip
 *.app
 *.x86_64
-*.zip
-
-# Otros
-[Cc]ache/
-[Rr]ecords/
-.vs/
